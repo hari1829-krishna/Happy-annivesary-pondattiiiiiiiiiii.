@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Anniversary Wishes</title>
+  <style>
+    body {display:flex;align-items:center;justify-content:center;height:100vh;background:#fff7f0;font-family:sans-serif;}
+    .card {padding:2rem;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.1);text-align:center;}
+    h1 {margin-bottom:1rem;}
+    button {padding:0.5rem 1rem;border:none;border-radius:8px;cursor:pointer;background:#ffb6c1;}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 id="msg">Happy Anniversary 💖</h1>
+    <button onclick="showRandom()">Click Me 💌</button>
+  </div>
+
+  <script>
+    const msgs = [
+      "Happy Anniversary 💞",
+      "Iniya Thirumana Naal Vaazhthukkal 💐",
+      "Love grows stronger every year 💖",
+      "Unakkaaga oru sirappana naal 💫",
+      "Together forever ❤️",
+      "Endrum ungal vaazhkai magizhchiyaga irakkattum 💝",
+      "Two hearts, one soul 💍",
+      "Nesam niraindha vazhkai vaazhga 💕",
+      "Iniya kootaniyai kadavul kaapattum 🙏",
+      "A beautiful journey continues 🌹"
+    ];
+    function showRandom(){
+      const i = Math.floor(Math.random()*msgs.length);
+      document.getElementById("msg").textContent = msgs[i];
+    }
+    showRandom();
+  </script>
+</body>
+</html>
